@@ -1,0 +1,6 @@
+graphite-quick contains code from Herdr Power Tools, https://github.com/stefanoginella/herdr-powertools
+(commit 9211d29), from its mod `quick-actions`, Copyright (c) 2026 Douglas Cunha, MIT License (LICENSE-quick-actions):
+
+- actions.js: the folder and repository filter (vars.js) and which fields an action has (store.js). Changed: shorter,
+  only what the card shows.
+- main.js: which terminal an action runs in (currentTarget in vars.js). Changed: only its folder and machine.

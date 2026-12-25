@@ -1,0 +1,6 @@
+graphite-changes contains code from Herdr Power Tools, https://github.com/stefanoginella/herdr-powertools
+(commit 9211d29), Copyright 2026 Stefano Ginella, Apache License 2.0 (LICENSE-APACHE at the repository root):
+
+- git.js: how the answer of `git status` is read (parseStatus), from its mod `git-panel`. Changed: one list of files
+  against the last commit in place of staged and unstaged ones, conflicts and submodules.
+- repos.js: how Git's sh.exe is found on Windows, from its sh.js. Changed: shorter, for one script without arguments.

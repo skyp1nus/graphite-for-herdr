@@ -1,0 +1,9 @@
+graphite-usage contains code from Herdr Power Tools, https://github.com/stefanoginella/herdr-powertools
+(commit 9211d29), Apache License 2.0 (LICENSE-APACHE at the repository root). The files are copies from
+its mod `agent-usage`:
+
+- collect.mjs, reduce.js, pace.js, forecast-schedule.js, model-rules.js, subscriptions.js, usage-agents.js,
+  alias.js: unchanged.
+- main.js, week.js, shapes.js: written for Herdr Graphite. The steps of a collection (restore, collect,
+  save) and the way the line shapes are made follow its main.js. Left out: Codex, Copilot, OpenCode,
+  Antigravity, other machines, dev containers, the project filter and the settings.

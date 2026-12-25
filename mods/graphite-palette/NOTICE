@@ -1,0 +1,7 @@
+graphite-palette contains code from other projects:
+
+- chats.js, how past Claude Code chats are listed and resumed: Over9k (over9k-new-menu),
+  https://github.com/herunan/herdr-over9k, Copyright (c) 2026 the Over9k authors, MIT License (LICENSE-over9k).
+  Changed: one script reads all transcripts at once; Claude Code only.
+- catalog.js, the names and the hidden list of the app's commands, and the letter score in match.js: Herdr's own
+  command palette (frame/palette), Apache License 2.0 (LICENSE-APACHE at the repository root). Changed.

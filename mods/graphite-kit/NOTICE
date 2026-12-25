@@ -1,0 +1,8 @@
+graphite-kit contains work from other projects:
+
+- The icons: the 16 px drawings of Hairline Icons, https://github.com/Hairline-UI/hairline-icons,
+  Copyright (c) 2026 Hairline UI, MIT License (LICENSE-hairline). Changed: some have a dot or a line of their own,
+  and those drawn in two colours are two files. slash.svg in graphite-usage is from there too.
+  Drawn for Herdr Graphite: arc, done, idle, needs, needs-mark, offline, restore, track, preview and the ones in ctx/.
+- fonts/: Inter 4.001, https://github.com/rsms/inter, Copyright (c) 2016 The Inter Project Authors, SIL Open Font
+  License 1.1 (fonts/OFL.txt). Changed: without its TrueType hints, renamed Inter Graphite.

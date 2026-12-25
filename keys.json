@@ -1,0 +1,19 @@
+{
+  "layout:herdr-graphite": {
+    "ctrl-shift-p": "mod.open:graphite-palette",
+    "ctrl-shift-k": "mod.open:graphite-palette",
+    "ctrl-shift-b": "graphite-data.sidebar",
+    "ctrl-tab": "graphite-data.switcher",
+    "ctrl-shift-w": "graphite-data.close-tab",
+    "ctrl-shift-x": "graphite-data.close-pane",
+    "alt-e": "graphite-data.editor",
+    "alt-g": "graphite-data.changes",
+    "alt-shift-f": "graphite-data.search",
+    "alt-shift-d": "graphite-data.database",
+    "alt-shift-u": "graphite-data.usage",
+    "ctrl-shift-h": "graphite-data.names",
+    "alt-q": "graphite-bar.quick",
+    "alt-shift-left": "graphite-data.back",
+    "alt-shift-right": "graphite-data.forward"
+  }
+}

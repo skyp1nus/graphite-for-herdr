@@ -1,0 +1,22 @@
+Herdr Graphite
+Copyright 2026 skyp1nus
+
+Parts of this work come from others:
+- Over9k for Herdr, https://github.com/herunan/herdr-over9k, MIT (mods/graphite-data/LICENSE-over9k,
+  mods/graphite-palette/LICENSE-over9k)
+- Herdr Power Tools, https://github.com/stefanoginella/herdr-powertools, Copyright 2026 Stefano Ginella, Apache License
+  2.0 (LICENSE-APACHE). It includes files derived from Herdr (https://herdr.dev), under the same license
+- `quick-actions` of Herdr Power Tools, Copyright (c) 2026 Douglas Cunha, MIT (mods/graphite-quick/LICENSE-quick-actions)
+- `machine-add`, `sheet-pane` and the command palette (`frame/palette`), shipped with Herdr, Apache License 2.0
+  (LICENSE-APACHE)
+- `claude-resume`, https://github.com/jordanlyall/herdr-claude-resume, Copyright (c) 2026 Jordan Lyall, MIT
+  (mods/claude-resume/LICENSE). The whole mod is in mods/claude-resume, changed for Windows: it knows a restart by the
+  process id of herdr-core, writes PowerShell command lines for PowerShell terminals, knows Git's sh.exe and bash.exe as
+  shells, looks for files without the program `test`, types nothing during `herdr-app check`, and gives its line a
+  background and a border; hook.py reads and
+  writes UTF-8 and closes its file before it removes it
+- Hairline Icons, https://github.com/Hairline-UI/hairline-icons, Copyright (c) 2026 Hairline UI, MIT
+  (mods/graphite-kit/LICENSE-hairline): most of the icons in mods/graphite-kit
+- Inter, https://github.com/rsms/inter (hints removed, renamed Inter Graphite), SIL Open Font License 1.1
+  (mods/graphite-kit/fonts/OFL.txt)
+Where a mod's folder has a NOTICE, that file names the files and what was changed.

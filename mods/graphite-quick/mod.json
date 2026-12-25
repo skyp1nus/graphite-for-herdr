@@ -1,0 +1,5 @@
+{
+  "place": "none",
+  "title": "Quick actions",
+  "overlay": { "kind": "popup", "frame": "none", "width": 360, "height": 420 }
+}

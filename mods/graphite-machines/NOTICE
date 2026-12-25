@@ -1,0 +1,6 @@
+graphite-machines contains code from another Herdr mod:
+
+- ssh.js (reading ~/.ssh/config with its Include lines), and in main.js how a machine is added, watched and asked
+  about (hc machine add, what needs an answer in a terminal, Macs, servers that stop programs at logout):
+  `machine-add` 0.1.21, shipped with Herdr, Apache License 2.0 (LICENSE-APACHE at the repository root).
+  Changed: the design and the words, one list of hosts and machines, hidden names, a login that ran out.

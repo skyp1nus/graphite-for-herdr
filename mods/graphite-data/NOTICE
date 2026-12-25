@@ -1,0 +1,12 @@
+graphite-data contains code from other Herdr mods:
+
+- claude-info.py, and the "Clear and recap" steps in recap.js: Over9k, https://github.com/herunan/herdr-over9k,
+  Copyright (c) 2026 the Over9k authors, MIT License (LICENSE-over9k). Changed: see the head of claude-info.py.
+- close-plan.js: Over9k, as above. Unchanged. closeAsk in main.js, which opens its question: from over9k-menu, changed.
+- kit.js, here and in the other graphite-* mods: how an agent's name is read from its terminal's title (agentTitle),
+  from Over9k's agent-name.js. Changed: shorter.
+- chats.js: written after the mod claude-resume, https://github.com/jordanlyall/herdr-claude-resume,
+  Copyright (c) 2026 Jordan Lyall, MIT License (mods/claude-resume/LICENSE). Changed: only terminals where
+  nothing reports a status are typed into.
+- pace.js, forecast-schedule.js: Herdr Power Tools, https://github.com/stefanoginella/herdr-powertools
+  (commit 9211d29), Apache License 2.0 (LICENSE-APACHE at the repository root). Unchanged.

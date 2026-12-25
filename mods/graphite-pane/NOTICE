@@ -1,0 +1,6 @@
+graphite-pane contains code from another Herdr mod:
+
+- The pane header in main.js (finding the pane, the program's icon, focus and zoom): `sheet-pane` 0.1.19, shipped
+  with Herdr, Apache License 2.0 (LICENSE-APACHE at the repository root), by way of `pane-names` from Herdr Power
+  Tools (https://github.com/stefanoginella/herdr-powertools, Apache License 2.0). Changed: the design, the names, the
+  buttons and the menu; the folder, the branch and the status chips are gone.
