@@ -102,7 +102,7 @@ You need Herdr, started at least once, and Python 3.9 or newer. Python, Git, Nod
 **With your agent.** Tell it:
 
 ```
-Read ~/.config/herdr-app/AGENTS.md, then add this layout: herdr.dev/layouts/skyp1nus/graphite-for-herdr
+Read ~/.config/herdr-app/AGENTS.md, then add this layout: https://github.com/skyp1nus/graphite-for-herdr/tree/main
 ```
 
 It should run `install.py` and not copy the files by hand, because the layout also uses mods that are not in this repository.
